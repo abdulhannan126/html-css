@@ -1,0 +1,98 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 800px;
+    padding: 30px;
+    margin: 50px;
+}
+.sedans{
+    background-color: hsl(31, 77%, 52%);
+    height: 310px;
+    color: hsla(0, 0%, 100%, 0.75);
+    padding: 30px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+
+}
+.suvs{
+    background-color: hsl(184, 100%, 22%);
+    color: hsla(0, 0%, 100%, 0.75);
+    padding: 30px;
+    
+}
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+    color: hsla(0, 0%, 100%, 0.75);
+    padding: 30px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+button{
+    background-color: hsl(0, 0%, 95%);
+    border-radius: 50px;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+}
+h1{
+    color: hsl(0, 0%, 95%);
+    font-size: 25px;
+    font-weight: 600px;
+    padding: 10px ;
+    font-family: "Big Shoulders", sans-serif;
+    text-transform: uppercase;
+    margin-bottom: -10px;
+    
+}
+p{
+    font-size: 13px;
+    color: hsla(0, 0%, 95%, 0.87);
+    font-weight: 400;
+    padding: 10px;
+    font-family: "Lexend Deca", sans-serif;
+}
+button{
+    padding: 10px;
+    margin-top: 40px;
+    margin-left: 10px;
+    width: 100px;
+    justify-content: center;
+}
+.btnone{
+    color: hsl(31, 77%, 52%);
+}
+.btntwo{
+   color: hsl(184, 100%, 22%); 
+}
+.btnthree{
+        color: hsl(179, 100%, 13%);
+}
+@media screen and (max-width:500px) { 
+  .container{
+    background-color: hsl(0, 0%, 100%);
+    width: 60%;
+    display: flex;
+    justify-content:  center;
+    align-items: center;
+    flex-direction: column;
+
+  } 
+  .sedans{
+    border-bottom-left-radius: 0px;
+    border-top-right-radius: 10px;
+    
+}
+.luxury{
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 0px;
+}
+
+
+}

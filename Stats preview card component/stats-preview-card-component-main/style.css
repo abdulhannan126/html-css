@@ -1,0 +1,80 @@
+body{
+    background-color: hsl(233, 47%, 7%);
+    font-family: "Inter",sans-serif;
+    font-weight: 400;
+}
+.mobile-img{
+    display: none;
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+    width: 1030px;
+    margin: 20vh auto;
+    border-radius: 10px;
+    background-color: hsl(244, 37%, 16%);
+    overflow: hidden;
+    color: hsl(0, 0%, 100%);
+    height: 430px;
+}
+.card .detail {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 70px;
+}
+
+.stats-text{
+    color: hsla(0, 0%, 100%, 0.6);
+}
+.Stats{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-left: -50px;
+    margin-bottom: -20px;
+    text-transform: uppercase;
+    font-family: "Inter",sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    gap: 20px;
+    
+}
+.Stats div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.stats-text{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 5px;
+
+}
+
+.stats-text{
+    margin-left: 25px;
+}
+.texts{
+    margin-top: -30px;
+}
+.Stats span{
+    font-size: 12px;
+    font-weight: 400;
+
+}
+.desktop-img::before{
+    content: "";
+    position: absolute;
+    top: 1;
+    left: 3;
+    width: 100%;
+    height: 100%;
+    background-color: hsl(277, 63%, 44%);
+    opacity: 0.5;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.desktop-img{
+    position: relative;
+}

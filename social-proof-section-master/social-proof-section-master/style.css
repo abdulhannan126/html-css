@@ -1,0 +1,203 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    font-family: "League Spartan", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-cont {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    margin-bottom: 4rem;
+    gap: 2rem;
+
+}
+
+.starbox {
+    display: flex;
+    align-items: center;
+    background-color: #f8aaf63a;
+    padding: 0rem 2rem;
+    border-radius: 10px;
+    width: 21rem;
+
+
+}
+
+.bot-cont {
+    display: flex;
+    align-items: center;
+
+}
+
+.card {
+    max-width: 1110px;
+
+}
+
+.boxes {
+    display: grid;
+    gap: 15px;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.starbox:nth-child(1) {
+    justify-self: flex-start;
+}
+
+.starbox:nth-child(2) {
+    justify-self: center;
+    margin-left: -4rem;
+}
+
+.starbox:nth-child(3) {
+    justify-self: flex-end;
+    margin-right: 5rem;
+}
+
+.head {
+    color: #531d50;
+    font-size: 2rem;
+    font-family: "tasa explorer", sans-serif;
+    font-weight: 700;
+    width: 500px;
+    line-height: 3rem;
+    margin-bottom: 1.5rem;
+    margin-top: 0;
+}
+
+.detail {
+    color: #938891;
+    width: 380px;
+    line-height: 1.4rem;
+    font-weight: 500;
+}
+
+.stars {
+    margin-right: 1.5rem;
+}
+
+.source-text {
+    color: #4f294f;
+    font-weight: 700;
+    font-family: "josefin sans", sans-serif;
+}
+
+.reviews {
+    display: flex;
+    gap: 25px;
+    margin: 2rem;
+    color: white;
+}
+
+.review {
+    background-color: #511f50;
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.reviewprofile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.reviewprofile img {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+.very {
+    margin-top: -0.8rem;
+    color: #bf5794;
+    font-weight: 500;
+
+
+}
+
+.comp {
+    line-height: 1.4rem;
+}
+
+.name {
+    font-weight: 700;
+}
+
+.Irene {
+    position: relative;
+    top: 15px;
+}
+
+.Anne {
+    position: relative;
+    top: 30px;
+}
+
+.comment {
+    width: 275px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        max-width: 400px;
+        margin: 3.5rem;
+    }
+
+    .main-cont {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .reviews {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .boxes {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .starbox {
+        flex-direction: column;
+        padding: 1rem;
+        width: 19rem;
+    }
+
+    .starbox:nth-child(1) {
+        align-self: auto;
+        margin-left: 2rem;
+    }
+
+    .starbox:nth-child(2) {
+        align-self: auto;
+        margin-right: -4rem;
+    }
+
+    .starbox:nth-child(3) {
+        align-self: center;
+        margin-right: 2rem;
+    }
+
+    .detail {
+        justify-self: center;
+        width: 300px;
+
+    }
+
+    .head {
+        width: 400px;
+        font-size: 25px;
+
+    }
+    .starbox
+}

@@ -1,0 +1,86 @@
+body{
+    background-image: url(./images/bg-desktop.svg);
+    background-color: hsl(257, 40%, 49%);
+    background-repeat: no-repeat;
+}
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    margin-top: -180px;
+}
+button{
+    width: 180px;
+    height: 45px;
+    border-radius: 25px;
+    border-style: none;
+    box-shadow: 5px 5px hsla(259, 40%, 33%, 0.295);
+    margin-left: -390px;
+    color: hsl(257, 40%, 49%);
+}
+.head{
+    padding-right: 150px;
+    font-family: "Poppins",sans-serif;
+    font-weight: 400;
+    color: white;
+}
+.para{
+    padding-right: 40px;
+    font-family: "Open Sans",sans-serif;
+    margin-top: -20px;
+    padding-bottom: 10px;
+    color: rgba(255, 255, 255, 0.815);
+}
+.huddle{
+    padding: 50px;
+    width: 200px;
+}
+.mainimg{
+    padding-left: 50px;
+    height: 450px;
+}
+@media screen and (max-width:500px) {
+    .main-container{
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+        
+    
+    }
+    .mainimg{
+        width: 320px;
+        height: 220px;
+        margin-left: -50px;
+    }
+    .head{
+        margin-top: 200px;
+        padding-right: 5px;
+        padding-left: 5px;
+        font-size: small;
+        width: 300px;
+    }
+    body{
+        background-image: url(./images/bg-mobile.svg);
+    }
+    button{
+        margin-left: 0;
+        width: 200px;
+        height: 50px;
+        border-radius: 30px;
+    }
+    .para{
+        margin-right: -35px;
+    }
+    .huddle{
+        margin-left: -40px;
+        width: 150px;
+    }
+}
